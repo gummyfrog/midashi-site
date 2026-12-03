@@ -40,3 +40,5 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 32px 0; }
 .credit { color: var(--muted); font-size: 15px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 footer a { color: var(--muted); }
+a.store { display: inline-block; margin: 8px 0 4px; padding: 12px 20px; border-radius: 12px; background: var(--accent); color: var(--ground); font-weight: 600; text-decoration: none; }
+a.store:hover { filter: brightness(1.05); }
