@@ -1,0 +1,17 @@
+{
+  "app_id": "6840794731",
+  "pt": "",
+  "_naming": "ct = <channel>-<placement>[-<who>], lowercase, hyphens, 30 chars max. Short link = midashi.app/<slug>.",
+  "links": {
+    "tt": "tiktok-bio",
+    "ig": "instagram-bio",
+    "yt": "youtube-bio",
+    "th": "threads-bio",
+    "go": "other"
+  },
+  "creators": {},
+  "site": {
+    "page": "web-page",
+    "banner": "web-banner"
+  }
+}
