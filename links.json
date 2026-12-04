@@ -1,0 +1,17 @@
+{
+  "app_id": "6840794731",
+  "pt": "120123366",
+  "_naming": "ct = channel name for bios (tiktok, instagram), creator-<handle> for creators, web-* for the site. Lowercase, hyphens, 30 chars max. Short link = midashi.app/<slug>.",
+  "links": {
+    "tt": "tiktok",
+    "ig": "instagram",
+    "yt": "youtube",
+    "th": "threads",
+    "go": "other"
+  },
+  "creators": {},
+  "site": {
+    "page": "web-page",
+    "banner": "web-banner"
+  }
+}
