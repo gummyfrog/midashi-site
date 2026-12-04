@@ -181,7 +181,8 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
 
 .end { text-align: center; padding-bottom: 0 !important; }
 .end > img { border-radius: 18px; box-shadow: 0 14px 24px -14px rgba(35, 33, 29, 0.5); }
-.end-title { font: 700 24px/1.2 var(--heading); letter-spacing: -0.02em; color: var(--navy); margin: 18px 0 4px !important; }
+.end-line { font: 700 clamp(30px, 7vw, 44px)/1.1 var(--heading); letter-spacing: -0.03em; color: var(--red); margin: 24px 0 10px !important; }
+.end-title { font: 700 17px/1.2 var(--heading); letter-spacing: -0.01em; color: var(--navy); margin: 0 0 6px !important; }
 
 @media (min-width: 800px) {
   :root { --gutter: 40px; }
