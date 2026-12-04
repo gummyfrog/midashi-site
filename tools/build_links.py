@@ -73,7 +73,13 @@ for f in glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True):
     if any(rel == os.path.join(p[1:], "index.html") for p in built):
         continue
     s = open(f).read()
-    s2 = re.sub(r'https://apps\.apple\.com/app/(?:apple-store/)?id\d+(?:\?[^"]*)?', html.escape(page_url), s)
+    # Swap App Store links in the markup, but leave JSON-LD script blocks with the plain URL.
+    parts = re.split(r'(<script type="application/ld\+json">.*?</script>)', s, flags=re.S)
+    for i in range(0, len(parts), 2):
+        parts[i] = re.sub(r'https://apps\.apple\.com/app/(?:apple-store/)?id\d+(?:\?[^"]*)?', html.escape(page_url), parts[i])
+    for i in range(1, len(parts), 2):
+        parts[i] = re.sub(r'https://apps\.apple\.com/app/(?:apple-store/)?id\d+(?:\?[^"]*)?', f"https://apps.apple.com/app/id{APP}", parts[i])
+    s2 = "".join(parts)
     s2 = re.sub(r'<meta name="apple-itunes-app" content="[^"]*">', f'<meta name="apple-itunes-app" content="{banner}">', s2)
     if s2 != s:
         open(f, "w").write(s2)
