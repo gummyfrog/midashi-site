@@ -33,7 +33,7 @@ PAGE = """<!doctype html>
 <title>Midashi on the App Store</title>
 <meta property="og:title" content="Midashi: Learn Japanese">
 <meta property="og:description" content="Useful words first. Talk from day one. A Japanese course for iPhone, with all of N5 free.">
-<meta property="og:image" content="https://midashi.app/img/og.jpg">
+<meta property="og:image" content="https://midashi.app/img/og-2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta http-equiv="refresh" content="0; url={url}">
 <link rel="icon" href="/favicon.png" type="image/png">
