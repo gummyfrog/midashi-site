@@ -130,6 +130,33 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
 .sample-note { color: var(--muted); font-size: 14px; }
 @media (max-width: 480px) { .sample .lvl { display: none; } }
 
+/* Credits: stroke-order drawing from KanjiVG */
+.strokes {
+  margin: 0 0 40px; padding: 28px 24px 22px;
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 18px;
+}
+.strokes figcaption { color: var(--muted); font-size: 14px; margin: 10px 0 0; text-align: center; }
+.strokes svg { display: block; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.strokes .cell { stroke: var(--rule); stroke-width: 1; }
+.strokes .cross { stroke: var(--rule); stroke-width: 0.8; stroke-dasharray: 3 3; }
+.draw { width: 100%; max-width: 420px; margin: 0 auto; }
+.draw .ghost { stroke: var(--rule); stroke-width: 3.2; }
+.draw .ink path {
+  stroke: var(--navy); stroke-width: 3.6; stroke-dasharray: 1 2;
+  animation-timing-function: ease-in-out; animation-iteration-count: infinite;
+}
+.strip {
+  list-style: none; margin: 28px auto 0; padding: 22px 0 0; max-width: 520px;
+  border-top: 1px solid var(--rule);
+  display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px;
+}
+.strip li { margin: 0; text-align: center; }
+.strip span { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.strip .done path { stroke: var(--navy); stroke-width: 4.5; }
+.strip .now { stroke: var(--red); stroke-width: 5; }
+.strip .dot { fill: var(--red); stroke: none; }
+@media (min-width: 800px) { .strokes { padding: 40px 40px 28px; } .strip { gap: 10px; } }
+
 /* 404 */
 .lost { text-align: center; padding-top: 14vh !important; padding-bottom: 6vh !important; }
 .lost h1 { font-family: var(--ja); font-weight: 600; font-size: clamp(40px, 11vw, 72px); letter-spacing: 0.02em; }
